@@ -31,7 +31,7 @@ principles to applying them in real-world scenarios.
 
 The Interoperability Architecture Solutions portal offers courses to
 know more about EIRA and eGovERA. A list of the available courses can be
-seen on annex 8.5
+seen in :ref:`appendices:EU Academy Courses`.
 
 Purpose of this Specification
 -----------------------------
@@ -111,7 +111,8 @@ interfaces, and infrastructure building blocks.
 Alignment of EIRA with TOGAF
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-EIRA incorporates core concepts from TOGAF v9.1, including architecture
+EIRA incorporates core concepts from TOGAF® (first aligned with version 9.1;
+the current edition is the TOGAF Standard, 10th Edition), including architecture
 patterns, building blocks, and architectural views and viewpoints. These
 elements strengthen EIRA’s methodological foundation and improve its
 usability for practitioners familiar with established enterprise

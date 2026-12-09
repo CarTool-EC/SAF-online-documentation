@@ -18,6 +18,13 @@ models aligned with European interoperability standards.
 The Tool Ecosystem
 ~~~~~~~~~~~~~~~~~~
 
+No single tool covers the whole work of an architect. Models are created in
+Archi, enriched with EIRA and eGovERA content through CarTool, and checked
+for conformance in the Interoperability Test Bed. When several architects
+work on the same model, it can also be shared through coArchi. :numref:`fig-tool-ecosystem` gives an overview of
+how these tools fit together across the Analysis and Design phases, and which
+activities fall outside the scope of the framework.
+
 .. figure:: _images/media/fig22-tool-ecosystem.png
    :name: fig-tool-ecosystem
    :width: 100%
@@ -30,10 +37,9 @@ The Tool Ecosystem
          model validation. Implementation-stage testing is shown as outside
          the framework's scope.
 
-   Figure 22: Modelling and Conformance Tool Ecosystem for EIRA and eGovERA
+   Modelling and Conformance Tool Ecosystem for EIRA and eGovERA
 
-The tools described in this chapter work together as one ecosystem, shown in
-Figure 22:
+The table below summarises the role of each tool in the ecosystem:
 
 .. list-table::
    :header-rows: 1
@@ -41,18 +47,19 @@ Figure 22:
 
    * - Tool
      - Role in the ecosystem
-   * - **Archi**
+   * - `Archi <https://www.archimatetool.com/>`__
      - The open-source ArchiMate® modelling tool in which models are built.
-   * - **CarTool**
+   * - `CarTool <https://interoperable-europe.ec.europa.eu/collection/european-interoperability-reference-architecture-eira/solution/cartography-tool>`__
      - An Archi plugin; the main instrument for EIRA and eGovERA modelling.
        It applies the EIRA viewpoints, manages ABBs, SBBs and their
        metadata, gives access to ELIS and ELAP, and supports the modelling
        of interventions with ABB-to-SBB traceability.
-   * - **coArchi**
+   * - `coArchi <https://github.com/archimatetool/archi-modelrepository-plugin>`__
      - Lets several architects work on the same model through a shared Git
        repository, including offline work and conflict resolution.
-   * - **Interoperability Test Bed**
-     - Hosts the Interoperability Architecture Solutions Validator, which
+   * - `Interoperability Test Bed <https://interoperable-europe.ec.europa.eu/collection/interoperability-test-bed-repository/solution/interoperability-test-bed>`__
+     - Hosts the `Interoperability Architecture Solutions Validator
+       <https://www.itb.ec.europa.eu/eira/upload>`__, which
        checks models against validation profiles using XML Schema for
        structure and Schematron for semantic rules. ABB validation applies
        in the Analysis phase and SBB validation in the Design phase.
@@ -115,8 +122,10 @@ In addition, Archi includes tools that support both learning and analysis:
 
 .. seealso::
 
-   Archi can be downloaded and installed from its website. See
-   :ref:`appendices:Useful links` for the link to the official website.
+   Archi can be downloaded and installed from the `Archi website
+   <https://www.archimatetool.com/>`__, which also offers the user guide.
+   All links in this chapter are also listed in
+   :ref:`appendices:Useful links`.
 
 coArchi
 ~~~~~~~
@@ -144,7 +153,9 @@ contexts.
 
 .. seealso::
 
-   :ref:`appendices:Useful links` for the link to the official website.
+   coArchi is installed from the `Archi plug-ins page <https://www.archimatetool.com/plugins/>`__.
+   Its source code and documentation are on `GitHub
+   <https://github.com/archimatetool/archi-modelrepository-plugin>`__.
 
 Cartography Tool (CarTool)
 ~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -166,8 +177,10 @@ structure. It introduces direct support for:
 
 .. seealso::
 
-   The CarTool user guide, listed in :ref:`appendices:Useful links`, for
-   details on the installation and usage of CarTool.
+   - `CarTool on the Interoperable Europe Portal <https://interoperable-europe.ec.europa.eu/collection/european-interoperability-reference-architecture-eira/solution/cartography-tool>`__, for the
+     latest release
+   - The `CarTool user guide (PDF)
+     <https://cartool-ec.github.io/CarTool/CarTool%20v6.1.0.%20Userguide_v1.00.pdf>`__, for installation and usage
 
 .. rubric:: Purpose
 
@@ -195,8 +208,9 @@ CarTool directly addresses the following architectural challenges:
   explicit.
 - **Difficulty in aligning with EIRA** – CarTool simplifies the complexity
   of EIRA by providing in-tool access to EIRA views, building block
-  documentation, the European Library of Interoperability Specifications
-  (ELIS), and the European Library of Architecture Principles (ELAP).
+  documentation, the `EIRA Library of Interoperability Specifications
+  (ELIS) <https://interoperable-europe.ec.europa.eu/solution/elis/about>`__, and the `European Library of Architecture
+  Principles (ELAP) <https://interoperable-europe.ec.europa.eu/collection/common-assessment-method-standards-and-specifications-camss/solution/elap>`__.
 - **Challenges in reuse and governance** – CarTool enables reuse by
   suggesting existing SBBs when modelling new solutions, reducing
   duplication and improving architectural governance.
@@ -212,7 +226,8 @@ CarTool provides the following high-level architectural capabilities:
 - **ABB and SBB management** – Enables structured management of ABBs and
   their instantiation as SBBs, automatically pre-populating required EIRA
   metadata attributes and providing auto-completion suggestions from the
-  European Interoperability Cartography.
+  `European Interoperability Cartography
+  <https://interoperable-europe.ec.europa.eu/collection/interoperability-architecture-solutions/solution/european-interoperability-cartography-eic>`__.
 - **Access to interoperability specifications and architecture
   principles** – Integrates ELIS and ELAP, allowing standards and
   architecture principles to be browsed and applied directly within
@@ -244,7 +259,7 @@ Test and Conformance Using Interoperability Test Bed
 Overview of the Interoperability Test Bed
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-The Interoperability Test Bed is an online, intuitive, and self-service
+The `Interoperability Test Bed <https://interoperable-europe.ec.europa.eu/collection/interoperability-test-bed-repository/solution/interoperability-test-bed>`__ is an online, intuitive, and self-service
 platform for conformance testing of IT systems and artefacts against
 semantic and technical specifications.
 
@@ -320,8 +335,9 @@ the lifecycle.
 Interoperability Architecture Solutions Validator and Model Conformance
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-A central mechanism for validation is the Interoperability Architecture
-Solutions Validator, provided within the Interoperability Test Bed. The
+A central mechanism for validation is the `Interoperability Architecture
+Solutions Validator <https://www.itb.ec.europa.eu/eira/upload>`__, provided within the Interoperability
+Test Bed. The
 Interoperability Architecture Solutions Validator enables the verification
 of EIRA and eGovERA models against predefined validation profiles, ensuring
 that they conform to expected modelling conventions and architectural rules.
@@ -351,6 +367,13 @@ Through this process, the validator ensures that:
 
 This contributes to making architecture models **machine-readable,
 verifiable, and reusable**.
+
+.. seealso::
+
+   - `Interoperability Architecture Solutions Validator
+     <https://www.itb.ec.europa.eu/eira/upload>`__, to upload and validate a model
+   - `Test Bed guide on governance interoperability design and conformance
+     testing <https://www.itb.ec.europa.eu/docs/guides/latest/governanceInteroperability/index.html>`__, which describes how the validator works
 
 Role in Specification Development and Refinement
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~

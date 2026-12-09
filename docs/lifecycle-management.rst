@@ -18,13 +18,13 @@ following steps:
    :align: center
    :alt: Development Lifecycle Management
 
-   Figure 8: Development Lifecycle Management
+   Development Lifecycle Management
 
 #. `Start`_
 #. `Analysis`_
 #. `Testing`_
 #. `Design`_
-#. `Realization`_ (not in scope of EIRA/eGovERA)
+#. `Realisation`_ (not in scope of EIRA/eGovERA)
 #. `Composition/Integration`_ (not in scope of EIRA/eGovERA)
 #. `End`_ (not in scope of EIRA/eGovERA)
 
@@ -72,7 +72,7 @@ relationships with other ABBs.
 
 .. seealso::
 
-   :ref:`aim:Analysis of the target Interoperable Solution` for further
+   :ref:`aim:Analysis phase` for further
    information about the analysis phase.
 
 Testing
@@ -86,29 +86,30 @@ DG DIGIT.
    :ref:`tools:Test and Conformance Using Interoperability Test Bed` for
    further information.
 
-Testing depends on the phase in which the project is. It can be identified
-two different phases:
+The kind of testing depends on the phase of the project. There are two
+kinds:
 
-**Analysis/Solution Model Validation**
-   This validation can be achieved from the analysis and design phases and
-   corresponds to validate that the model that we are creating is
-   conformant with the rules established by EIRA and eGovERA for analysing
-   and designing a solution. Testbed allows to upload the model and conduct
-   this validation.
+**Analysis and Design Model Conformance**
+   During the Analysis and Design phases, the architecture model is checked
+   for conformance with the modelling rules of EIRA and eGovERA. The model
+   is uploaded to the Interoperability Architecture Solutions Validator in
+   the Interoperability Test Bed, which reports any deviations.
 
-   It can be concluded that this testing is conducted through the model
-   created to check the consistency, completeness and aligned with the
-   guidelines established by EIRA and eGovERA.
+   This check confirms that the model is consistent, complete and aligned
+   with the EIRA and eGovERA guidelines. It is a conformance check in the
+   sense used by the EIRA & eGovERA specification: it verifies the model
+   against the reference architecture, while validation assesses whether
+   the architecture is fit for its purpose.
 
 **Implementation Interoperability Testing (not in the scope of EIRA/eGovERA)**
-   This testing is reached from realization and composition/integration
+   This testing is reached from realisation and composition/integration
    phases, and it is out of scope of EIRA and eGovERA. To validate that the
    Solution Building Blocks (SBBs) correctly implement the requirements
    defined by the Architecture Building Blocks (ABBs) and conform to the
    interoperability, reusability, and compliance principles defined in
    EIRA / eGovERA. This phase includes the definition and execution of test
    strategies aligned with the LOST views, ensuring that functional,
-   semantic, organizational, and technical aspects are properly verified.
+   semantic, organisational, and technical aspects are properly verified.
 
    - Testing activities should cover **unit, integration, system, and
      acceptance testing**, ensuring traceability back to the originating
@@ -118,7 +119,7 @@ two different phases:
      expected within the European interoperability context.
    - **Test results, defects, and validation outcomes** should be
      systematically documented within the eGovERA model, maintaining
-     consistency between architecture artifacts and implementation
+     consistency between architecture artefacts and implementation
      evidence.
 
    It can be concluded that this testing corresponds to ensure that the
@@ -135,7 +136,7 @@ components, services, data models, specifications and interfaces required
 to fulfil the identified requirements.
 
 - The design is conducted using ArchiMate elements aligned with EIRA /
-  eGovERA guidelines, ensuring that each SBB realizes one or more ABBs and
+  eGovERA guidelines, ensuring that each SBB realises one or more ABBs and
   that traceability is maintained across the lifecycle.
 - Design decisions should consider reuse of existing building blocks,
   alignment with reference architectures, and compliance with
@@ -153,25 +154,25 @@ to fulfil the identified requirements.
 
 .. seealso::
 
-   :ref:`aim:Design of the target Interoperable Solution` for further
+   :ref:`aim:Design phase` for further
    information about the design phase.
 
-Realization
+Realisation
 ~~~~~~~~~~~
 
 .. important::
 
    Not in scope of EIRA/eGovERA.
 
-The realization phase focuses on the implementation of the SBBs defined
+The realisation phase focuses on the implementation of the SBBs defined
 during the design phase. This includes the development, configuration, or
-customization of software components, services, and infrastructure elements
-required to operationalize the solution.
+customisation of software components, services, and infrastructure elements
+required to operationalise the solution.
 
-- Each SBB is realized using appropriate technologies and platforms,
+- Each SBB is realised using appropriate technologies and platforms,
   ensuring alignment with the architectural specifications and
   interoperability requirements defined in previous phases.
-- Traceability between ABBs, SBBs, and implementation artifacts must be
+- Traceability between ABBs, SBBs, and implementation artefacts must be
   preserved, enabling clear linkage between requirements, design, and
   delivered components.
 - Implementation activities should follow established development
@@ -186,21 +187,21 @@ Composition/Integration
 
    Not in scope of EIRA/eGovERA.
 
-The composition and integration phase ensures that individually realized
+The composition and integration phase ensures that individually realised
 SBBs are assembled into a coherent and functioning system. This involves
 orchestrating and integrating components across different layers and LOST
 views, ensuring that interfaces, data exchanges, and service interactions
 are correctly implemented.
 
 - Integration activities must validate that SBBs interoperate as defined in
-  the architecture, particularly in cross-organizational and cross-border
+  the architecture, particularly in cross-organisational and cross-border
   scenarios. This includes alignment with interoperability frameworks, data
   exchange standards, and security requirements defined by EIRA / eGovERA.
 - The phase also includes the configuration of middleware, APIs, and
   integration mechanisms necessary to enable seamless communication between
   components.
 - Any integration issues identified must be addressed, potentially
-  triggering updates in the design or realization phases.
+  triggering updates in the design or realisation phases.
 
 **Outcome:** a fully integrated solution that reflects the architecture
 defined in the earlier phases and is ready for final validation and
@@ -217,7 +218,7 @@ The end phase represents the completion of the architecture development and
 implementation lifecycle. At this stage, the solution is fully validated,
 integrated, and ready for operational use.
 
-All architectural artifacts within the eGovERA model should be finalized,
+All architectural artefacts within the eGovERA model should be finalised,
 ensuring that ABBs, SBBs, and their relationships are consistent, complete,
 and properly documented. This includes:
 
@@ -390,9 +391,9 @@ between analysis and design activities:
          segmented by LOST view, by Digital Business Capability, or both,
          with an example sequence and selection criteria for each.
 
-   Figure 9: Delivery Approaches for Interoperable Solutions – Tranches and Increments
+   Delivery Approaches for Interoperable Solutions – Tranches and Increments
 
-Figure 9 summarises the four approaches for delivering an interoperable
+:numref:`fig-delivery-approaches` summarises the four approaches for delivering an interoperable
 solution and the two units they are built from.
 
 A **tranche** (τ) is a partial implementation – analysis and design – that
@@ -461,7 +462,7 @@ requirements prior to design.
    :align: center
    :alt: Linear Waterfall – Approach
 
-   Figure 10: Linear Waterfall – Approach
+   Linear Waterfall – Approach
 
 Tranches are defined based on selected segmentation criteria and
 collectively ensure full coverage of the target solution.
@@ -489,7 +490,7 @@ context.
    :align: center
    :alt: Linear Waterfall – Segmentation by View
 
-   Figure 11: Linear Waterfall – Segmentation by View
+   Linear Waterfall – Segmentation by View
 
 .. rubric:: Segmentation by Digital Business Capabilities
 
@@ -508,7 +509,7 @@ interoperability views within that scope.
    :align: center
    :alt: Linear Waterfall – Segmentation by DBC
 
-   Figure 12: Linear Waterfall – Segmentation by DBC
+   Linear Waterfall – Segmentation by DBC
 
 .. rubric:: Combined Segmentation
 
@@ -547,7 +548,7 @@ begin.
    :align: center
    :alt: Incremental Waterfall – Approach
 
-   Figure 13: Incremental Waterfall – Approach
+   Incremental Waterfall – Approach
 
 This approach enables progressive structuring of the solution while
 preserving strong control over completeness and consistency.
@@ -573,7 +574,7 @@ additional views.
    :align: center
    :alt: Incremental Waterfall – Segmentation by View
 
-   Figure 14: Incremental Waterfall – Segmentation by View
+   Incremental Waterfall – Segmentation by View
 
 .. rubric:: Segmentation by Digital Business Capabilities
 
@@ -590,7 +591,7 @@ Business Capabilities.
    :align: center
    :alt: Incremental Waterfall – Segmentation by DBC
 
-   Figure 15: Incremental Waterfall – Segmentation by DBC
+   Incremental Waterfall – Segmentation by DBC
 
 Each increment contributes to the overall solution scope.
 
@@ -627,7 +628,7 @@ activities, which may be iterated multiple times.
    :align: center
    :alt: Linear Agile – Approach
 
-   Figure 16: Linear Agile – Approach
+   Linear Agile – Approach
 
 Design activities can start without waiting for analysis to be completed
 across all tranches, enabling faster feedback and adaptation.
@@ -644,7 +645,7 @@ next.
    :align: center
    :alt: Linear Agile – Segmentation by View
 
-   Figure 17: Linear Agile – Segmentation by View
+   Linear Agile – Segmentation by View
 
 .. rubric:: Segmentation by Digital Business Capabilities
 
@@ -663,7 +664,7 @@ next.
    :align: center
    :alt: Linear Agile – Segmentation by DBC
 
-   Figure 18: Linear Agile – Segmentation by DBC
+   Linear Agile – Segmentation by DBC
 
 .. rubric:: Combined Segmentation
 
@@ -697,7 +698,7 @@ followed by design, with possible iterations.
    :align: center
    :alt: Incremental Agile – Approach
 
-   Figure 19: Incremental Agile – Approach
+   Incremental Agile – Approach
 
 Design can start as soon as sufficient analysis is available for the
 current increment, without waiting for full coverage of all increments.
@@ -714,7 +715,7 @@ Each increment adds new views and refines existing ones through iterations.
    :align: center
    :alt: Incremental Agile – Segmentation by View
 
-   Figure 20: Incremental Agile – Segmentation by View
+   Incremental Agile – Segmentation by View
 
 .. rubric:: Segmentation by Digital Business Capabilities
 
@@ -731,7 +732,7 @@ Business Capabilities.
    :align: center
    :alt: Incremental Agile – Segmentation by DBC
 
-   Figure 21: Incremental Agile – Segmentation by DBC
+   Incremental Agile – Segmentation by DBC
 
 Each increment is iteratively analysed and designed.
 

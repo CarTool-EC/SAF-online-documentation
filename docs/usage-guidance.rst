@@ -11,16 +11,16 @@ services.
 
 Two reference architectures work together:
 
-**EIRA© – the analytical backbone**
-   The European Interoperability Reference Architecture (EIRA©) enables
+**EIRA – the analytical backbone**
+   The European Interoperability Reference Architecture (EIRA) enables
    stakeholders to systematically assess requirements across legal,
-   organisational, semantic and technical dimensions. This ensures that all
-   relevant constraints and dependencies are identified early, mitigating the
-   risk of misalignment between policy intent and operational delivery.
+   organisational, semantic and technical dimensions. Relevant constraints
+   and dependencies are identified early, so that operational delivery stays
+   aligned with policy intent.
 
-**eGovERA© – from analysis to design**
-   Building on this analytical foundation, the eGovernment Reference
-   Architecture (eGovERA©) extends the process into the design and
+**eGovERA – from analysis to design**
+   Building on this analytical foundation, the eGovernment European
+   Reference Architecture (eGovERA) extends the process into the design and
    operational domain. By introducing greater granularity and domain-specific
    guidance, it supports decision-making and portfolio management, allowing
    administrations to move from conceptual alignment to actionable solution
@@ -74,10 +74,10 @@ An Intervention at a Glance
          traceability per LOST view, the business and technical teams,
          supporting tools and the reusable outputs of an intervention.
 
-   Figure 7: Using the Reference Architecture in an Intervention – Phases, Roles and Outputs
+   Using the Reference Architecture in an Intervention – Phases, Roles and Outputs
 
 An intervention applies the reference architecture to a concrete Digital
-Public Service (DPS) over a pilot of about three months. Figure 7 shows how
+Public Service (DPS) over a pilot of about three months. :numref:`fig-intervention-lifecycle` shows how
 the work is organised.
 
 The intervention starts from legislation, which sets the objectives the DPS
@@ -333,8 +333,8 @@ technical services:
 
 **Result:** a detailed and actionable blueprint, ensuring that all elements
 are aligned with recognised standards. Validation with stakeholders at this
-stage ensures feasibility and acceptance, mitigating the risk of
-implementation delays or redesign.
+stage confirms feasibility and acceptance, which avoids implementation
+delays and redesign later.
 
 Phase 5 – Share: Handover, communication, and closure
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^

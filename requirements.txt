@@ -1,2 +1,4 @@
-sphinx>=7.0
-sphinx-rtd-theme
+# Pinned so that local, Read the Docs and CI builds give the same result.
+# Update both versions together and rebuild with -W before committing.
+sphinx==9.2.0
+sphinx-rtd-theme==3.1.0

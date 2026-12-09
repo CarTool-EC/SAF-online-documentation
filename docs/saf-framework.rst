@@ -1,6 +1,26 @@
 eGovERA Solution Architecture Framework
 =======================================
 
+This chapter describes the structure of the eGovERA Solution Architecture
+Framework: the parts that every solution architecture built with EIRA and
+eGovERA is made of, and the rules that apply to them. It answers four
+questions:
+
+- **How is a solution described?** Through the four LOST views of EIRA,
+  modelled in ArchiMate® (:ref:`saf-framework:Architecture Views`).
+- **What is it built from?** Architecture Building Blocks for the
+  requirements and Solution Building Blocks for the chosen solutions, linked
+  by traceability (:ref:`saf-framework:Building Blocks`).
+- **What bounds the design?** Design principles, constraints, and the
+  reference architectures and enablers to reuse
+  (:ref:`saf-framework:Design Principles`, :ref:`saf-framework:Constraints`,
+  :ref:`saf-framework:Reference Architectures and Enablers`).
+- **How is it checked and kept up to date?** Review for conformance and
+  compliance, and the framework's release cycle
+  (:ref:`saf-framework:Governance and Review Process`).
+
+:numref:`fig-saf-overview` shows how these elements fit together.
+
 .. figure:: _images/media/fig01-saf-framework-overview.png
    :name: fig-saf-overview
    :width: 100%
@@ -11,10 +31,9 @@ eGovERA Solution Architecture Framework
          Technical enablers, design principles and constraints, and the
          governance and review process frame the whole.
 
-   Figure 1: eGovERA Solution Architecture Framework – Views, Building Blocks and Governance
+   eGovERA Solution Architecture Framework – Views, Building Blocks and Governance
 
-The eGovERA Solution Architecture Framework brings together four elements,
-summarised in Figure 1.
+The four elements are summarised below.
 
 **Architecture views**
    The framework describes a solution through the four LOST views of EIRA,
@@ -42,6 +61,7 @@ summarised in Figure 1.
    Federated Identity and Access Management, Cross-Domain Data Exchange and
    Data Space Enablers are recurring, technology-agnostic groupings of ABBs in
    the Technical – Application view.
+
    .. This needs to be handled before publishing it. This section is poor and does not represent the reality. 
 
 **Principles, constraints and governance**
@@ -91,7 +111,7 @@ services.
    :align: center
    :alt: EIRA Legal view
 
-   Figure 2: Legal View
+   Legal View
 
 Organisational View
 ~~~~~~~~~~~~~~~~~~~
@@ -111,7 +131,7 @@ entities.
    :align: center
    :alt: EIRA Organisational view
 
-   Figure 3: Organisational View
+   Organisational View
 
 Semantic View
 ~~~~~~~~~~~~~
@@ -131,7 +151,7 @@ consistently understood.
    :align: center
    :alt: EIRA Semantic view
 
-   Figure 4: Semantic View
+   Semantic View
 
 Technical View
 ~~~~~~~~~~~~~~
@@ -151,14 +171,14 @@ underlying infrastructure required for connectivity.
    :align: center
    :alt: EIRA Technical view – Application
 
-   Figure 5: Technical View – Application
+   Technical View – Application
 
 .. figure:: _images/media/fig06-technical-view-infrastructure.png
    :width: 100%
    :align: center
    :alt: EIRA Technical view – Infrastructure
 
-   Figure 6: Technical View – Infrastructure
+   Technical View – Infrastructure
 
 Modelling Standard
 ~~~~~~~~~~~~~~~~~~
@@ -209,11 +229,11 @@ The following principles guide every solution design:
    across solutions.
 
 **Alignment with European-level initiatives**
-   Including regulatory and data-sharing frameworks, this ensures that
-   systems remain compliant and strategically relevant, reducing the risk of
-   future rework.
+   Designs follow European regulatory and data-sharing frameworks, so that
+   systems remain compliant and strategically relevant and need less rework
+   later.
 
-The eGovernment Reference Architecture (eGovERA) adds further value:
+The eGovernment European Reference Architecture (eGovERA) adds further value:
 
 - **Granularity** – it adds more granular architectural specifications,
   enabling more precise analysis and design of digital public services.
@@ -338,14 +358,14 @@ Key characteristics of ABBs:
   intermediate granularity, aligned with the European Interoperability
   Framework principles and expressed as functional expectations tied to
   attributes of European public services. Solutions developed using these
-  definitions therefore reflect agreed standards and policy objectives,
-  reducing the risk of misalignment with regulatory frameworks.
+  definitions therefore reflect agreed standards, policy objectives and
+  regulatory frameworks.
 - **Generic, not concrete.** ABBs describe generic characteristics and
   functionalities rather than concrete solutions. They are used to model
   reference architectures and solution templates, providing a structured
   foundation for consistent system analysis. This enables reuse and
-  comparability across projects while mitigating the risk of fragmentation
-  or duplication of effort in large-scale public sector environments.
+  comparability across projects and avoids fragmentation and duplicated
+  effort in large-scale public sector environments.
 
 ABBs in EIRA and eGovERA
 ^^^^^^^^^^^^^^^^^^^^^^^^
@@ -367,9 +387,9 @@ architecture model through the definition of relationships with other
 elements:
 
 - **Relationships between ABBs** – such as specialisation, composition,
-  usage or realisation – structure requirements at different levels of
+  serving or realisation – structure requirements at different levels of
   abstraction and capture dependencies within and across LOST views.
-- **Relationships between ABBs and SBBs** – such as realisation or usage,
+- **Relationships between ABBs and SBBs** – such as realisation or serving,
   established during the design phase – ensure that each requirement is
   explicitly related to one or more solution elements.
 
@@ -400,8 +420,7 @@ Key characteristics of SBBs:
 - **Realisation of ABBs.** An SBB is a concrete implementation or
   specification that realises an ABB, specialising the abstract capabilities
   previously defined. This keeps implementation decisions aligned with
-  architectural requirements, reducing the risk of divergence between design
-  and execution.
+  the architectural requirements.
 - **Modular composition.** Solutions are composed of one or more SBBs
   assembled to meet specific stakeholder needs. This supports flexibility,
   allowing organisations to adapt or extend solutions without redesigning
@@ -443,7 +462,7 @@ through the definition of relationships with other elements:
 - **Relationships between SBBs** – such as composition, aggregation or
   serving – describe how solution components interact and are structured
   within and across LOST views.
-- **Relationships between SBBs and ABBs** – such as realisation or usage –
+- **Relationships between SBBs and ABBs** – such as realisation or serving –
   ensure that each solution element is explicitly linked to the requirements
   it realises, maintaining consistency between analysis and design.
 
