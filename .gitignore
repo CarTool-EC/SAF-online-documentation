@@ -20,6 +20,10 @@ _build/
 
 # OS files
 .DS_Store
-Thumbs.dbdocs/build/
+Thumbs.db
+
+# Build output (never commit)
+docs/build/
+_deploy_temp/
 
 _preview_build/

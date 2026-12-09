@@ -1,0 +1,9 @@
+{% extends "!footer.html" %}
+
+{#- Adds a "Report an issue" link inside the page footer (see html_context in conf.py) #}
+{%- block extrafooter %}
+  {%- if issues_url %}
+  <p class="saf-report"><a href="{{ issues_url }}">Report an issue or suggest a change</a></p>
+  {%- endif %}
+  {{ super() }}
+{%- endblock %}
