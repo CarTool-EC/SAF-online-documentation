@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="330" viewBox="0 0 820 330" font-family="Lato, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">Architecture Implementation Method overview</title>
+  <desc id="d">The Analysis phase turns policy objectives into a validated ABB model; the Design phase turns that model into a validated SBB model. Each phase ends with a conformance check in the Interoperability Architecture Solutions Validator. ABB-to-SBB traceability links the two phases.</desc>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#4a5a66"/></marker>
+  </defs>
+  <rect width="820" height="330" fill="#ffffff"/>
+
+  <!-- inputs -->
+  <rect x="10" y="95" width="130" height="90" rx="8" fill="#f4f6f8" stroke="#5b6b77"/>
+  <text x="75" y="122" text-anchor="middle" font-size="13" font-weight="700" fill="#011E2E">Inputs</text>
+  <text x="75" y="142" text-anchor="middle" font-size="12" fill="#33434f">Policy objectives</text>
+  <text x="75" y="158" text-anchor="middle" font-size="12" fill="#33434f">Digital Business</text>
+  <text x="75" y="173" text-anchor="middle" font-size="12" fill="#33434f">Capabilities</text>
+  <line x1="140" y1="140" x2="168" y2="140" stroke="#4a5a66" stroke-width="2" marker-end="url(#a)"/>
+
+  <!-- analysis -->
+  <rect x="170" y="40" width="250" height="200" rx="10" fill="#eef7f1" stroke="#2f7d4f" stroke-width="2"/>
+  <text x="295" y="68" text-anchor="middle" font-size="16" font-weight="700" fill="#2f7d4f">Analysis</text>
+  <text x="190" y="96" font-size="12.5" fill="#33434f">1  Identify the capabilities</text>
+  <text x="190" y="118" font-size="12.5" fill="#33434f">2  Express requirements as ABBs</text>
+  <text x="208" y="134" font-size="12.5" fill="#33434f">for each LOST view</text>
+  <text x="190" y="156" font-size="12.5" fill="#33434f">3  Link ABBs to principles</text>
+  <text x="208" y="172" font-size="12.5" fill="#33434f">and policy objectives</text>
+  <rect x="190" y="190" width="210" height="34" rx="6" fill="#ffffff" stroke="#2f7d4f" stroke-dasharray="4 3"/>
+  <text x="295" y="212" text-anchor="middle" font-size="12.5" font-weight="700" fill="#2f7d4f">4  Conformance check: ABB</text>
+
+  <line x1="420" y1="140" x2="448" y2="140" stroke="#4a5a66" stroke-width="2" marker-end="url(#a)"/>
+  <text x="435" y="128" text-anchor="middle" font-size="10" fill="#4a5a66">ABB</text>
+  <text x="435" y="160" text-anchor="middle" font-size="10" fill="#4a5a66">model</text>
+
+  <!-- design -->
+  <rect x="450" y="40" width="250" height="200" rx="10" fill="#eef4fa" stroke="#1f5f9e" stroke-width="2"/>
+  <text x="575" y="68" text-anchor="middle" font-size="16" font-weight="700" fill="#1f5f9e">Design</text>
+  <text x="470" y="96" font-size="12.5" fill="#33434f">1  Find candidate SBBs</text>
+  <text x="488" y="112" font-size="12.5" fill="#33434f">for each ABB (ELIS, ELAP)</text>
+  <text x="470" y="134" font-size="12.5" fill="#33434f">2  Select SBBs, record decisions</text>
+  <text x="470" y="156" font-size="12.5" fill="#33434f">3  Link each SBB to the ABB</text>
+  <text x="488" y="172" font-size="12.5" fill="#33434f">it realises</text>
+  <rect x="470" y="190" width="210" height="34" rx="6" fill="#ffffff" stroke="#1f5f9e" stroke-dasharray="4 3"/>
+  <text x="575" y="212" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1f5f9e">4  Conformance check: SBB</text>
+
+  <line x1="700" y1="140" x2="728" y2="140" stroke="#4a5a66" stroke-width="2" marker-end="url(#a)"/>
+  <rect x="730" y="95" width="80" height="90" rx="8" fill="#f4f6f8" stroke="#5b6b77"/>
+  <text x="770" y="122" text-anchor="middle" font-size="13" font-weight="700" fill="#011E2E">Output</text>
+  <text x="770" y="144" text-anchor="middle" font-size="12" fill="#33434f">Solution</text>
+  <text x="770" y="160" text-anchor="middle" font-size="12" fill="#33434f">architecture</text>
+  <text x="770" y="175" text-anchor="middle" font-size="12" fill="#33434f">model</text>
+
+  <!-- traceability -->
+  <path d="M295,240 C295,295 575,295 575,240" fill="none" stroke="#5a4a9c" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#a)"/>
+  <text x="435" y="300" text-anchor="middle" font-size="12.5" font-weight="700" fill="#5a4a9c">ABB-to-SBB traceability</text>
+
+  <!-- tool band -->
+  <text x="435" y="24" text-anchor="middle" font-size="12" fill="#4a5a66">Modelled in Archi with CarTool · checked with the Interoperability Architecture Solutions Validator</text>
+</svg>

@@ -47,9 +47,9 @@ div.body {
     padding: 0;
 }
 
-/* Hide duplicated title text */
-.wy-side-nav-search>a {
-    font-size: 0;
+/* The title is given by the logo's alt text (see _templates/layout.html) */
+.wy-side-nav-search>a.eira-home {
+    display: block;
 }
 
 /* ===== Navigation ===== */
@@ -96,3 +96,87 @@ div.body {
 .rst-content table.docutils {
     width: 100%;
 }
+
+/* ===== Sidebar version label ===== */
+
+.wy-side-nav-search .sidebar-version {
+    margin-top: 0.75rem;
+    color: #ffffff;
+    font-size: 13px;
+    font-weight: 400;
+}
+
+/* ===== Look and feel shared with the EIRA & eGovERA specification ===== */
+.rst-content h1 { color:#011E2E; }
+.rst-content h2 { color:#011E2E; border-bottom:1px solid #dfe5ea; padding-bottom:.35rem; }
+/* Soft blue banner on the home page (contrast above 7:1) */
+.eira-hero { background:#EAF2F9; color:#1E3A52; padding:2rem 2.25rem; border-radius:10px; border-left:6px solid #1F6696; margin-bottom:1.75rem; }
+.eira-hero p { margin-bottom:.6rem; color:#1E3A52; }
+.eira-hero .eira-applies p { color:#1E3A52; font-size:14px; margin:1rem 0 0; padding-top:.75rem; border-top:1px solid #C5D9EA; }
+
+/* Figures never wider than the text column (fixes inch widths on small screens) */
+.rst-content figure img, .rst-content img { max-width:100%; height:auto!important; }
+.rst-content figure img { border:1px solid #dfe5ea; border-radius:6px; padding:8px; background:#fff; }
+.rst-content figcaption { font-size:14px; color:#4a5a66; text-align:center; }
+
+/* Link colours: at least 4.5:1 on white (WCAG AA) */
+.rst-content a { color:#1F6696; }
+.rst-content a:visited { color:#7d3c98; }
+.wy-nav-top { background:#1F6696; }
+footer, footer p { color:#595959; }
+
+/* ===== Back to top ===== */
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.eira-top{position:fixed;right:.6rem;bottom:1.5rem;width:40px;height:40px;line-height:40px;text-align:center;background:#011E2E;color:#fff!important;border-radius:20px;font-size:18px;z-index:50}
+.eira-top:focus-visible{outline:3px solid #FFD617}
+@media print{.eira-top{display:none}}
+@media (max-width:1180px){.eira-top{position:static;display:block;margin:1rem auto}}
+
+/* Diagrams: show that a click opens the full-size image */
+.rst-content figure a.image-reference { position:relative; display:inline-block; padding-top:40px; cursor:zoom-in; }
+.rst-content figure a.image-reference::after { content:""; position:absolute; top:2px; right:0; width:34px; height:34px; border-radius:17px; background:#011E2E url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='2.5' stroke-linecap='round'%3E%3Ccircle cx='10.5' cy='10.5' r='6'/%3E%3Cpath d='M15 15l5 5M10.5 8v5M8 10.5h5'/%3E%3C/svg%3E") center/22px no-repeat; }
+.rst-content figure a.image-reference:focus-visible { outline:3px solid #0a5bb5; outline-offset:2px; }
+@media print { .rst-content figure a.image-reference::after { display:none; } }
+
+/* ===== Home page: kicker, lead and chapter tiles (same look as the EIRA specification) ===== */
+.eira-hero .eira-kicker p { color:#1F6696; font-weight:700; font-size:14px; text-transform:uppercase; letter-spacing:.04em; }
+.eira-hero .eira-lead p { color:#0B2E4A; font-size:24px; line-height:1.35; font-weight:600; }
+.rst-content p.eira-group { color:var(--c); font-weight:700; font-size:16px; margin:1.75rem 0 .6rem; padding-left:.75rem; border-left:5px solid var(--c); }
+.group-start{--c:#2f7d4f} .group-design{--c:#1f5f9e} .group-gov{--c:#5a4a9c} .group-ref{--c:#5b6b77}
+.tile-start{--c:#2f7d4f;--b:#eef7f1} .tile-design{--c:#1f5f9e;--b:#eef4fa} .tile-gov{--c:#5a4a9c;--b:#f2f0fa} .tile-ref{--c:#5b6b77;--b:#f4f6f8}
+.saf-tiles { display:grid; grid-template-columns:repeat(2, minmax(0,1fr)); gap:1rem; margin-bottom:.5rem; }
+@media (max-width:768px) { .saf-tiles { grid-template-columns:1fr; } }
+.saf-tile { position:relative; border:1px solid #d5dde3; border-left:5px solid var(--c); border-radius:8px; background:var(--b); padding:1rem 1.1rem; }
+.saf-tile:hover { border-color:var(--c); }
+.rst-content .saf-tile p { margin:0 0 .35rem; font-size:14.5px; line-height:1.5; color:#33434f; }
+.rst-content .saf-tile p strong { color:#011E2E; font-weight:600; }
+.rst-content .saf-tile p.saf-tile-title { font-size:16px; font-weight:700; margin-bottom:.4rem; color:#011E2E; }
+.rst-content .saf-tile p.saf-tile-title a { color:#011E2E; text-decoration:none; }
+/* The whole tile is clickable; the chapter link stays the only link for keyboards and screen readers */
+.rst-content .saf-tile p.saf-tile-title a::after { content:""; position:absolute; inset:0; }
+.rst-content .saf-tile p.saf-tile-title a:focus-visible { outline:none; }
+.saf-tile:focus-within { outline:3px solid #0a5bb5; outline-offset:2px; }
+.saf-tile .tile-no { display:inline-block; min-width:26px; height:26px; line-height:26px; border-radius:13px; text-align:center; background:var(--c); color:#fff; font-size:13px; margin-right:6px; }
+
+/* Footer: link to report an issue */
+.rst-content .saf-report, footer .saf-report { margin-top:.5rem; font-size:14px; }
+
+/* ===== Home page: square chapter cards, no coloured left edge ===== */
+.saf-tile { border:1px solid #d5dde3; border-left:1px solid #d5dde3; border-radius:0; }
+.saf-tile:hover { border-color:var(--c); }
+
+/* ===== Home page: Explore further – plain link lists, not cards ===== */
+.saf-explore { margin:2.75rem 0 0; padding-top:1.5rem; border-top:3px solid #011E2E; }
+.rst-content p.saf-section-title { font-size:20px; font-weight:700; color:#011E2E; margin:0 0 1rem; }
+.saf-explore-cols { display:grid; grid-template-columns:repeat(2, minmax(0,1fr)); gap:.5rem 2.5rem; }
+.saf-contact-cols { display:grid; grid-template-columns:repeat(3, minmax(0,1fr)); gap:1rem 2rem; }
+@media (max-width:768px) { .saf-explore-cols, .saf-contact-cols { grid-template-columns:1fr; } }
+.rst-content p.saf-col-title { font-size:13px; font-weight:700; text-transform:uppercase; letter-spacing:.05em; color:#4a5a66; margin:0 0 .4rem; }
+.rst-content .saf-explore ul { margin:0 0 1rem; }
+.rst-content .saf-explore li { list-style:none; margin-left:0; padding:.2rem 0; font-size:15px; line-height:1.45; border-bottom:1px solid #eef1f4; }
+.rst-content .saf-explore li p { margin:0; }
+
+/* ===== Home page: Contact and feedback – grey band at the end of the page ===== */
+.saf-contact { margin:2rem 0 1rem; padding:1.5rem 1.75rem; background:#f4f6f8; }
+.rst-content .saf-contact-item p { font-size:14.5px; line-height:1.55; margin:0; }

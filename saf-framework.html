@@ -6,36 +6,32 @@
   <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
 
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>1. eGovERA Solution Architecture Framework &mdash; eGovERA Solution Architecture Framework 1.0.0 documentation</title>
+  <title>4. eGovERA Solution Architecture Framework &mdash; eGovERA Solution Architecture Framework – release 1.0.0</title>
       <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=b86133f3" />
       <link rel="stylesheet" type="text/css" href="_static/css/theme.css?v=9edc463e" />
-      <link rel="stylesheet" type="text/css" href="_static/custom.css?v=b55727a9" />
+      <link rel="stylesheet" type="text/css" href="_static/custom.css?v=2576d896" />
 
   
       <script src="_static/jquery.js?v=5d32c60e"></script>
       <script src="_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
-      <script src="_static/documentation_options.js?v=8d563738"></script>
+      <script src="_static/documentation_options.js?v=a12e3537"></script>
       <script src="_static/doctools.js?v=fd6eb6e6"></script>
       <script src="_static/sphinx_highlight.js?v=6ffebe34"></script>
     <script src="_static/js/theme.js"></script>
     <link rel="index" title="Index" href="genindex.html" />
     <link rel="search" title="Search" href="search.html" />
-    <link rel="next" title="2. Usage Guidance and Methodology for an Intervention" href="usage-guidance.html" />
-    <link rel="prev" title="3. eGovERA Architecture Implementation Method" href="aim.html" /> 
+    <link rel="next" title="5. Usage Guidance and Methodology for an Intervention" href="usage-guidance.html" />
+    <link rel="prev" title="3. Architecture Implementation Method" href="aim.html" /> 
 </head>
 
 <body class="wy-body-for-nav"> 
   <div class="wy-grid-for-nav">
     <nav data-toggle="wy-nav-shift" class="wy-nav-side">
       <div class="wy-side-scroll">
-        <div class="wy-side-nav-search"  style="background: #2980B9" >
-
-          
-          
-          <a href="index.html" class="icon icon-home">
-            eGovERA Solution Architecture Framework
-              <img src="_static/logo.png" class="logo" alt="Logo"/>
-          </a>
+        <div class="wy-side-nav-search"  style="background: #1F6696" >
+  <a href="index.html" class="eira-home">
+    <img src="_static/logo.png" class="logo" alt="eGovERA Solution Architecture Framework – home"/>
+  </a>
 <div role="search">
   <form id="rtd-search-form" class="wy-form" action="search.html" method="get">
     <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" />
@@ -43,62 +39,57 @@
     <input type="hidden" name="area" value="default" />
   </form>
 </div>
+  <div class="sidebar-version">EIRA &amp; eGovERA v7.0.0</div>
         </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
-              <p class="caption" role="heading"><span class="caption-text">Getting Started</span></p>
-<ul>
+              <ul class="current">
 <li class="toctree-l1"><a class="reference internal" href="introduction.html">1. Introduction</a></li>
 <li class="toctree-l1"><a class="reference internal" href="context.html">2. Context</a></li>
-<li class="toctree-l1"><a class="reference internal" href="aim.html">3. eGovERA Architecture Implementation Method</a></li>
-</ul>
-<p class="caption" role="heading"><span class="caption-text">SAF Framework</span></p>
-<ul class="current">
-<li class="toctree-l1 current"><a class="current reference internal" href="#">1. eGovERA Solution Architecture Framework</a><ul>
-<li class="toctree-l2"><a class="reference internal" href="#architecture-views">1.1. Architecture Views</a></li>
-<li class="toctree-l2"><a class="reference internal" href="#design-principles">1.2. Design Principles</a></li>
-<li class="toctree-l2"><a class="reference internal" href="#constraints">1.3. Constraints</a></li>
-<li class="toctree-l2"><a class="reference internal" href="#reference-architectures-and-enablers">1.4. Reference Architectures and Enablers</a></li>
-<li class="toctree-l2"><a class="reference internal" href="#building-blocks">1.5. Building Blocks</a><ul>
-<li class="toctree-l3"><a class="reference internal" href="#architecture-building-blocks-abbs">1.5.1. Architecture Building Blocks (ABBs)</a><ul>
-<li class="toctree-l4"><a class="reference internal" href="#abbs-in-eira-and-egovera">1.5.1.1. ABBs in EIRA and eGovERA</a></li>
+<li class="toctree-l1"><a class="reference internal" href="aim.html">3. Architecture Implementation Method</a></li>
+<li class="toctree-l1 current"><a class="current reference internal" href="#">4. eGovERA Solution Architecture Framework</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="#architecture-views">4.1. Architecture Views</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="#legal-view">4.1.1. Legal View</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#organisational-view">4.1.2. Organisational View</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#semantic-view">4.1.3. Semantic View</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#technical-view">4.1.4. Technical View</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#modelling-standard">4.1.5. Modelling Standard</a></li>
 </ul>
 </li>
-<li class="toctree-l3"><a class="reference internal" href="#solution-building-blocks-sbbs">1.5.2. Solution Building Blocks (SBBs)</a><ul>
-<li class="toctree-l4"><a class="reference internal" href="#sbbs-in-eira-and-egovera">1.5.2.1. SBBs in EIRA and eGovERA</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#design-principles">4.2. Design Principles</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#constraints">4.3. Constraints</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#reference-architectures-and-enablers">4.4. Reference Architectures and Enablers</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#building-blocks">4.5. Building Blocks</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="#architecture-building-blocks-abbs">4.5.1. Architecture Building Blocks (ABBs)</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="#abbs-in-eira-and-egovera">4.5.1.1. ABBs in EIRA and eGovERA</a></li>
 </ul>
 </li>
-</ul>
-</li>
-<li class="toctree-l2"><a class="reference internal" href="#governance-and-review-process">1.6. Governance and Review Process</a><ul>
-<li class="toctree-l3"><a class="reference internal" href="#conformance-and-compliance">1.6.1. Conformance and Compliance</a></li>
-<li class="toctree-l3"><a class="reference internal" href="#conformance-levels">1.6.2. Conformance Levels</a></li>
-<li class="toctree-l3"><a class="reference internal" href="#maintenance-and-evolution">1.6.3. Maintenance and Evolution</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#solution-building-blocks-sbbs">4.5.2. Solution Building Blocks (SBBs)</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="#sbbs-in-eira-and-egovera">4.5.2.1. SBBs in EIRA and eGovERA</a></li>
 </ul>
 </li>
 </ul>
 </li>
-<li class="toctree-l1"><a class="reference internal" href="usage-guidance.html">2. Usage Guidance and Methodology for an Intervention</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#governance-and-review-process">4.6. Governance and Review Process</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="#conformance-and-compliance">4.6.1. Conformance and Compliance</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#conformance-levels">4.6.2. Conformance Levels</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#maintenance-and-evolution">4.6.3. Maintenance and Evolution</a></li>
 </ul>
-<p class="caption" role="heading"><span class="caption-text">Lifecycle &amp; Management</span></p>
-<ul>
-<li class="toctree-l1"><a class="reference internal" href="lifecycle-management.html">1. Main life-cycle management approaches for Interoperable Solutions implementation</a></li>
+</li>
 </ul>
-<p class="caption" role="heading"><span class="caption-text">Tools &amp; Resources</span></p>
-<ul>
-<li class="toctree-l1"><a class="reference internal" href="tools.html">1. Model Creation Supporting Tools</a></li>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="usage-guidance.html">5. Usage Guidance and Methodology for an Intervention</a></li>
+<li class="toctree-l1"><a class="reference internal" href="lifecycle-management.html">6. Main life-cycle management approaches for Interoperable Solutions implementation</a></li>
+<li class="toctree-l1"><a class="reference internal" href="tools.html">7. Model Creation Supporting Tools</a></li>
 </ul>
 <p class="caption" role="heading"><span class="caption-text">Additional Resources</span></p>
 <ul>
 <li class="toctree-l1"><a class="reference internal" href="appendices.html">Appendices</a></li>
-</ul>
-<ul>
-<li class="toctree-l1"><a class="reference internal" href="frontmatter.html">Document Information</a></li>
 </ul>
 
         </div>
       </div>
     </nav>
 
-    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Mobile navigation menu"  style="background: #2980B9" >
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Mobile navigation menu"  style="background: #1F6696" >
           <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
           <a href="index.html">eGovERA Solution Architecture Framework</a>
       </nav>
@@ -108,9 +99,8 @@
           <div role="navigation" aria-label="Page navigation">
   <ul class="wy-breadcrumbs">
       <li><a href="index.html" class="icon icon-home" aria-label="Home"></a></li>
-      <li class="breadcrumb-item active"><span class="section-number">1. </span>eGovERA Solution Architecture Framework</li>
+      <li class="breadcrumb-item active"><span class="section-number">4. </span>eGovERA Solution Architecture Framework</li>
       <li class="wy-breadcrumbs-aside">
-            <a href="_sources/saf-framework.rst.txt" rel="nofollow"> View page source</a>
       </li>
   </ul>
   <hr/>
@@ -119,353 +109,525 @@
            <div itemprop="articleBody">
              
   <section id="egovera-solution-architecture-framework">
-<h1><span class="section-number">1. </span>eGovERA Solution Architecture Framework<a class="headerlink" href="#egovera-solution-architecture-framework" title="Link to this heading"></a></h1>
+<h1><span class="section-number">4. </span>eGovERA Solution Architecture Framework<a class="headerlink" href="#egovera-solution-architecture-framework" title="Link to this heading"></a></h1>
+<p>This chapter describes the structure of the eGovERA Solution Architecture
+Framework: the parts that every solution architecture built with EIRA and
+eGovERA is made of, and the rules that apply to them. It answers four
+questions:</p>
+<ul class="simple">
+<li><p><strong>How is a solution described?</strong> Through the four LOST views of EIRA,
+modelled in ArchiMate® (<a class="reference internal" href="#architecture-views"><span class="std std-ref">Architecture Views</span></a>).</p></li>
+<li><p><strong>What is it built from?</strong> Architecture Building Blocks for the
+requirements and Solution Building Blocks for the chosen solutions, linked
+by traceability (<a class="reference internal" href="#building-blocks"><span class="std std-ref">Building Blocks</span></a>).</p></li>
+<li><p><strong>What bounds the design?</strong> Design principles, constraints, and the
+reference architectures and enablers to reuse
+(<a class="reference internal" href="#design-principles"><span class="std std-ref">Design Principles</span></a>, <a class="reference internal" href="#constraints"><span class="std std-ref">Constraints</span></a>,
+<a class="reference internal" href="#reference-architectures-and-enablers"><span class="std std-ref">Reference Architectures and Enablers</span></a>).</p></li>
+<li><p><strong>How is it checked and kept up to date?</strong> Review for conformance and
+compliance, and the framework’s release cycle
+(<a class="reference internal" href="#governance-and-review-process"><span class="std std-ref">Governance and Review Process</span></a>).</p></li>
+</ul>
+<p><a class="reference internal" href="#fig-saf-overview"><span class="std std-numref">Figure 2</span></a> shows how these elements fit together.</p>
+<figure class="align-default" id="fig-saf-overview">
+<a class="reference internal image-reference" href="_images/fig01-saf-framework-overview.png"><img alt="Overview of the eGovERA Solution Architecture Framework. Four LOST views (Legal, Organisational, Semantic, Technical) feed Architecture Building Blocks in the Analysis phase, which are realised by Solution Building Blocks in the Design phase and composed into a Solution. Technical enablers, design principles and constraints, and the governance and review process frame the whole." src="_images/fig01-saf-framework-overview.png" style="width: 100%;" />
+</a>
+<figcaption>
+<p><span class="caption-number">Figure 2 </span><span class="caption-text">eGovERA Solution Architecture Framework – Views, Building Blocks and Governance</span><a class="headerlink" href="#fig-saf-overview" title="Link to this image"></a></p>
+</figcaption>
+</figure>
+<p>The four elements are summarised below.</p>
+<dl class="simple">
+<dt><strong>Architecture views</strong></dt><dd><p>The framework describes a solution through the four LOST views of EIRA,
+expressed in ArchiMate®:</p>
+<ul class="simple">
+<li><p>the <strong>Legal</strong> view covers the regulatory environment and compliance
+obligations;</p></li>
+<li><p>the <strong>Organisational</strong> view covers processes, roles and collaboration
+between entities;</p></li>
+<li><p>the <strong>Semantic</strong> view covers shared definitions, vocabularies and data
+models;</p></li>
+<li><p>the <strong>Technical</strong> view covers both application functionality and the
+supporting infrastructure.</p></li>
+</ul>
+</dd>
+<dt><strong>Building blocks and traceability</strong></dt><dd><p>Each view contributes Architecture Building Blocks (ABBs), which express
+abstract, normative requirements during the Analysis phase. During the
+Design phase, ABBs are realised by Solution Building Blocks (SBBs) such as
+applications, services, data specifications, infrastructure and agreements.
+A solution is composed of one or more SBBs. The realisation relationship
+between ABBs and SBBs gives end-to-end traceability from requirement to
+implementation choice.</p>
+</dd>
+<dt><strong>Technical enablers</strong></dt><dd><p>Federated Identity and Access Management, Cross-Domain Data Exchange and
+Data Space Enablers are recurring, technology-agnostic groupings of ABBs in
+the Technical – Application view.</p>
+</dd>
+<dt><strong>Principles, constraints and governance</strong></dt><dd><p>Design principles (interoperability by design, reuse of standardised
+building blocks, alignment with EU initiatives) and constraints (EIF as
+mandatory baseline, ArchiMate notation, extension of EIRA, coverage of all
+LOST views) bound every design. Solution architectures are then reviewed
+for validation, conformance and compliance, and the framework itself
+evolves through major, minor and patch releases.</p>
+</dd>
+</dl>
+<p>The sections that follow describe each of these elements in detail.</p>
 <section id="architecture-views">
-<h2><span class="section-number">1.1. </span>Architecture Views<a class="headerlink" href="#architecture-views" title="Link to this heading"></a></h2>
-<p>The European Interoperability Reference Architecture establishes a
+<h2><span class="section-number">4.1. </span>Architecture Views<a class="headerlink" href="#architecture-views" title="Link to this heading"></a></h2>
+<p>The European Interoperability Reference Architecture (EIRA) establishes a
 structured approach to interoperability by separating concerns into four
-complementary views. This structure ensures that risks related to
-compliance, coordination, data consistency, and technology integration
-are addressed holistically rather than in isolation, reducing the
-likelihood of fragmented or incompatible digital public services. By
-organising these concerns into distinct but aligned views—Legal,
-Organisational, Semantic, and Technical—the framework enables
-decision-makers to understand how regulatory obligations, operational
-processes, information exchange, applications, and system infrastructure
-collectively influence public service delivery outcomes.</p>
-<p>The <strong>Legal view</strong> focuses on the regulatory environment that governs
-digital services. Its primary implication is risk control: failure to
-properly account for legislation, compliance obligations, or legal
-constraints can result in service disruption, penalties, or inability to
-operate across jurisdictions. By explicitly modelling these elements,
-the architecture ensures that interoperability initiatives are viable
-within existing legal frameworks and that enabling instruments are
-clearly identified.</p>
-<a class="reference internal image-reference" href="_images/image17.png"><img alt="_images/image17.png" class="align-center" src="_images/image17.png" style="width: 6.65972in; height: 4.79306in;" />
+complementary views: <strong>Legal</strong>, <strong>Organisational</strong>, <strong>Semantic</strong> and
+<strong>Technical</strong>.</p>
+<p>This structure ensures that risks related to compliance, coordination, data
+consistency and technology integration are addressed holistically rather than
+in isolation, reducing the likelihood of fragmented or incompatible digital
+public services. By organising these concerns into distinct but aligned views,
+the framework enables decision-makers to understand how regulatory
+obligations, operational processes, information exchange, applications and
+system infrastructure collectively influence public service delivery
+outcomes.</p>
+<section id="legal-view">
+<h3><span class="section-number">4.1.1. </span>Legal View<a class="headerlink" href="#legal-view" title="Link to this heading"></a></h3>
+<p>The Legal view focuses on the regulatory environment that governs digital
+services.</p>
+<ul class="simple">
+<li><p><strong>Primary implication – risk control.</strong> Failure to properly account for
+legislation, compliance obligations or legal constraints can result in
+service disruption, penalties, or inability to operate across
+jurisdictions.</p></li>
+<li><p><strong>What it ensures.</strong> By explicitly modelling these elements, the
+architecture ensures that interoperability initiatives are viable within
+existing legal frameworks and that enabling instruments are clearly
+identified.</p></li>
+</ul>
+<figure class="align-center" id="id1">
+<a class="reference internal image-reference" href="_images/fig02-legal-view.png"><img alt="EIRA Legal view" src="_images/fig02-legal-view.png" style="width: 100%;" />
 </a>
-<p>Figure 14 Legal View</p>
-<p>The <strong>Organisational view</strong> addresses how services are delivered in
-practice, defining the processes, roles, and collaboration mechanisms
-required across entities. Its impact lies in operational alignment;
-without clearly defined responsibilities and coordinated workflows, even
-technically sound systems may fail to deliver consistent outcomes. This
-view ensures that participating organisations can work together
-effectively, reducing inefficiencies and duplication of effort.</p>
-<a class="reference internal image-reference" href="_images/image18.png"><img alt="_images/image18.png" class="align-center" src="_images/image18.png" style="width: 6.67917in; height: 2.34375in;" />
+<figcaption>
+<p><span class="caption-number">Figure 3 </span><span class="caption-text">Legal View</span><a class="headerlink" href="#id1" title="Link to this image"></a></p>
+</figcaption>
+</figure>
+</section>
+<section id="organisational-view">
+<h3><span class="section-number">4.1.2. </span>Organisational View<a class="headerlink" href="#organisational-view" title="Link to this heading"></a></h3>
+<p>The Organisational view addresses how services are delivered in practice,
+defining the processes, roles and collaboration mechanisms required across
+entities.</p>
+<ul class="simple">
+<li><p><strong>Primary implication – operational alignment.</strong> Without clearly defined
+responsibilities and coordinated workflows, even technically sound systems
+may fail to deliver consistent outcomes.</p></li>
+<li><p><strong>What it ensures.</strong> Participating organisations can work together
+effectively, reducing inefficiencies and duplication of effort.</p></li>
+</ul>
+<figure class="align-center" id="id2">
+<a class="reference internal image-reference" href="_images/fig03-organisational-view.png"><img alt="EIRA Organisational view" src="_images/fig03-organisational-view.png" style="width: 100%;" />
 </a>
-<p>Figure 15 Organisational View</p>
-<p>The <strong>Semantic view</strong> ensures that information exchanged between systems
-is consistently understood. The business implication is data
-reliability: without shared definitions, standardised vocabularies, and
-agreed data models, information may be misinterpreted, leading to errors
-in decision-making and service execution. This view mitigates such risks
-by establishing a common meaning for data across organisational
-boundaries.</p>
-<a class="reference internal image-reference" href="_images/image19.png"><img alt="_images/image19.png" class="align-center" src="_images/image19.png" style="width: 6.67361in; height: 2.87986in;" />
+<figcaption>
+<p><span class="caption-number">Figure 4 </span><span class="caption-text">Organisational View</span><a class="headerlink" href="#id2" title="Link to this image"></a></p>
+</figcaption>
+</figure>
+</section>
+<section id="semantic-view">
+<h3><span class="section-number">4.1.3. </span>Semantic View<a class="headerlink" href="#semantic-view" title="Link to this heading"></a></h3>
+<p>The Semantic view ensures that information exchanged between systems is
+consistently understood.</p>
+<ul class="simple">
+<li><p><strong>Primary implication – data reliability.</strong> Without shared definitions,
+standardised vocabularies and agreed data models, information may be
+misinterpreted, leading to errors in decision-making and service
+execution.</p></li>
+<li><p><strong>What it ensures.</strong> A common meaning for data across organisational
+boundaries.</p></li>
+</ul>
+<figure class="align-center" id="id3">
+<a class="reference internal image-reference" href="_images/fig04-semantic-view.png"><img alt="EIRA Semantic view" src="_images/fig04-semantic-view.png" style="width: 100%;" />
 </a>
-<p>Figure 16 Semantic View</p>
-<p>The <strong>Technical view</strong> enables the actual exchange of data and
-communication between systems. It encompasses both application-level
-functionality and the underlying infrastructure required for
-connectivity. Its primary impact is service continuity and scalability;
-it ensures that systems can interact reliably and securely despite
-differences in technology platforms, deployment models such as
-on-premises or cloud environments, network configurations, and security
-frameworks.</p>
-<a class="reference internal image-reference" href="_images/image20.png"><img alt="_images/image20.png" class="align-center" src="_images/image20.png" style="width: 6.66389in; height: 4.69444in;" />
+<figcaption>
+<p><span class="caption-number">Figure 5 </span><span class="caption-text">Semantic View</span><a class="headerlink" href="#id3" title="Link to this image"></a></p>
+</figcaption>
+</figure>
+</section>
+<section id="technical-view">
+<h3><span class="section-number">4.1.4. </span>Technical View<a class="headerlink" href="#technical-view" title="Link to this heading"></a></h3>
+<p>The Technical view enables the actual exchange of data and communication
+between systems. It encompasses both application-level functionality and the
+underlying infrastructure required for connectivity.</p>
+<ul class="simple">
+<li><p><strong>Primary implication – service continuity and scalability.</strong></p></li>
+<li><p><strong>What it ensures.</strong> Systems can interact reliably and securely despite
+differences in technology platforms, deployment models (such as
+on-premises or cloud environments), network configurations and security
+frameworks.</p></li>
+</ul>
+<figure class="align-center" id="id4">
+<a class="reference internal image-reference" href="_images/fig05-technical-view-application.png"><img alt="EIRA Technical view – Application" src="_images/fig05-technical-view-application.png" style="width: 100%;" />
 </a>
-<p>Figure 17 Technical View - Application</p>
-<a class="reference internal image-reference" href="_images/image21.png"><img alt="_images/image21.png" class="align-center" src="_images/image21.png" style="width: 6.25954in; height: 5.25078in;" />
+<figcaption>
+<p><span class="caption-number">Figure 6 </span><span class="caption-text">Technical View – Application</span><a class="headerlink" href="#id4" title="Link to this image"></a></p>
+</figcaption>
+</figure>
+<figure class="align-center" id="id5">
+<a class="reference internal image-reference" href="_images/fig06-technical-view-infrastructure.png"><img alt="EIRA Technical view – Infrastructure" src="_images/fig06-technical-view-infrastructure.png" style="width: 100%;" />
 </a>
-<p>Figure 18 Technical View – Infrastructure</p>
+<figcaption>
+<p><span class="caption-number">Figure 7 </span><span class="caption-text">Technical View – Infrastructure</span><a class="headerlink" href="#id5" title="Link to this image"></a></p>
+</figcaption>
+</figure>
+</section>
+<section id="modelling-standard">
+<h3><span class="section-number">4.1.5. </span>Modelling Standard<a class="headerlink" href="#modelling-standard" title="Link to this heading"></a></h3>
 <p>To support consistency across all views, the architecture aligns with
-ArchiMate®, an internationally recognised modelling standard. This
-alignment ensures broad acceptance and provides a unified method to
-represent governance constraints, business operations, data structures,
-and technology components, thereby strengthening coherence across the
-entire architecture. Please refer to European Interoperability Reference
-Architecture Specification for further information.</p>
+ArchiMate®, an internationally recognised modelling standard. This alignment
+ensures broad acceptance and provides a unified method to represent
+governance constraints, business operations, data structures and technology
+components, thereby strengthening coherence across the entire architecture.</p>
+<div class="admonition seealso">
+<p class="admonition-title">See also</p>
+<p>The European Interoperability Reference Architecture (EIRA) Specification
+for further information.</p>
+</div>
+</section>
 </section>
 <section id="design-principles">
-<h2><span class="section-number">1.2. </span>Design Principles<a class="headerlink" href="#design-principles" title="Link to this heading"></a></h2>
-<p>The overarching objective of the design principles is to ensure that
-digital public services deliver consistent value across European
-administrations while remaining adaptable to future policy and
-technological developments. At the core of this approach is
-interoperability by design, which directly translates into reduced
-fragmentation between national systems and more seamless cross-border
-service delivery. By aligning system design with the European
-Interoperability Framework guidelines, administrations can minimise
-integration costs and avoid duplicative investments, thereby improving
-efficiency and accelerating service rollout. To operationalise this, a
-reference architecture is established as a reusable blueprint, ensuring
-that systems are not developed in isolation but instead follow a
-consistent and proven structure. This approach strengthens quality
-assurance and reduces implementation risk, as architectural decisions
-are guided by validated models rather than ad hoc design choices. The
-adoption of a service-oriented architecture style further reinforces
-this by structuring systems into modular, reusable services, enabling
-flexibility and scalability while supporting incremental modernisation.
-The inclusion of interoperability enablers as mandatory components
-ensures that interoperability is not treated as an afterthought but
-embedded into the core of every system. This is complemented by the use
-of standardised building blocks and specifications, which streamline
-architecture development processes and improve compatibility across
-solutions. Alignment with European-level initiatives, including
-regulatory and data-sharing frameworks, ensures that systems remain
-compliant and strategically relevant, reducing the risk of future
-rework.</p>
-<p>The eGovernment Reference Architecture introduces additional value by
-adding more granular architectural specifications, enabling more precise
-analysis and design of digital public services. Its business-agnostic
-nature ensures reuse across domains, maximising return on investment and
-supporting diverse service needs without requiring redesign. Supporting
-tools such as ontology and implementation roadmaps offer structured
-guidance to Member States, reducing ambiguity and accelerating adoption.
-Collectively, these principles enable both modernisation and long-term
-business continuity, ensuring that digital public services remain
-resilient.</p>
+<h2><span class="section-number">4.2. </span>Design Principles<a class="headerlink" href="#design-principles" title="Link to this heading"></a></h2>
+<p>The overarching objective of the design principles is to ensure that digital
+public services deliver consistent value across European administrations
+while remaining adaptable to future policy and technological developments.</p>
+<p>The following principles guide every solution design:</p>
+<dl class="simple">
+<dt><strong>Interoperability by design</strong></dt><dd><p>Directly translates into reduced fragmentation between national systems
+and more seamless cross-border service delivery. By aligning system design
+with the European Interoperability Framework (EIF) guidelines,
+administrations can minimise integration costs and avoid duplicative
+investments, improving efficiency and accelerating service roll-out.</p>
+</dd>
+<dt><strong>Reference architecture as a reusable blueprint</strong></dt><dd><p>Ensures that systems are not developed in isolation but follow a
+consistent and proven structure. This strengthens quality assurance and
+reduces implementation risk, as architectural decisions are guided by
+validated models rather than ad hoc design choices.</p>
+</dd>
+<dt><strong>Service-oriented architecture style</strong></dt><dd><p>Structures systems into modular, reusable services, enabling flexibility
+and scalability while supporting incremental modernisation.</p>
+</dd>
+<dt><strong>Interoperability enablers as mandatory components</strong></dt><dd><p>Ensures that interoperability is not treated as an afterthought but
+embedded into the core of every system.</p>
+</dd>
+<dt><strong>Standardised building blocks and specifications</strong></dt><dd><p>Streamline architecture development processes and improve compatibility
+across solutions.</p>
+</dd>
+<dt><strong>Alignment with European-level initiatives</strong></dt><dd><p>Designs follow European regulatory and data-sharing frameworks, so that
+systems remain compliant and strategically relevant and need less rework
+later.</p>
+</dd>
+</dl>
+<p>The eGovernment European Reference Architecture (eGovERA) adds further value:</p>
+<ul class="simple">
+<li><p><strong>Granularity</strong> – it adds more granular architectural specifications,
+enabling more precise analysis and design of digital public services.</p></li>
+<li><p><strong>Reuse across domains</strong> – its business-agnostic nature maximises return
+on investment and supports diverse service needs without requiring
+redesign.</p></li>
+<li><p><strong>Guidance for Member States</strong> – supporting tools such as the ontology and
+implementation roadmaps reduce ambiguity and accelerate adoption.</p></li>
+</ul>
+<p>Collectively, these principles enable both modernisation and long-term
+business continuity, ensuring that digital public services remain resilient.</p>
 </section>
 <section id="constraints">
-<h2><span class="section-number">1.3. </span>Constraints<a class="headerlink" href="#constraints" title="Link to this heading"></a></h2>
-<p>The constraints define the boundaries within which architectural
-decisions must be made, ensuring consistency, compliance, and alignment
-with European public sector objectives. Foremost among these is the
-requirement to adhere to the European Interoperability Framework, which
-establishes a mandatory baseline for interoperability across legal,
-organisational, semantic, and technical dimensions. This constraint
-ensures that all systems contribute to a cohesive ecosystem but also
-limits deviation, requiring careful alignment in design choices.</p>
-<p>Architectural representation is constrained to the use of the ArchiMate
-modelling notation, which standardises how systems are described and
-analysed. While this enhances clarity, comparability, and governance, it
-also requires specialised expertise and may limit flexibility in
-expressing certain concepts outside the notation’s scope. Additionally,
-the architecture must extend the European Interoperability Reference
-Architecture, meaning that all designs are inherently dependent on and
-must remain compatible with its specifications. This dependency reduces
-inconsistency but introduces a reliance on upstream updates and
-governance decisions.</p>
-<p>Policy and public administration alignment further constrains the
-architecture by requiring that all designs directly support European
-Union policy objectives and administrative processes. This ensures
-relevance and public value but may restrict purely technical
-optimisation where it conflicts with policy considerations. The
-requirement for continuous evolution under European Union programmes
-introduces an additional governance constraint, as architectures must
-adapt in line with programme priorities and timelines, potentially
-impacting stability and long-term planning.</p>
-<p>Finally, the obligation to address the LOST views simultaneously
-increases complexity. Designs must account not only for technical
-implementation but also for legal compliance, organisational structures,
-and semantic consistency. While this holistic approach strengthens
-interoperability and reduces systemic risk, it demands greater
-coordination and can extend development timelines.</p>
+<h2><span class="section-number">4.3. </span>Constraints<a class="headerlink" href="#constraints" title="Link to this heading"></a></h2>
+<p>The constraints define the boundaries within which architectural decisions
+must be made, ensuring consistency, compliance and alignment with European
+public sector objectives. Each constraint brings benefits but also has
+implications that must be managed.</p>
+<dl class="simple">
+<dt><strong>Adherence to the European Interoperability Framework</strong></dt><dd><p>The EIF establishes a mandatory baseline for interoperability across
+legal, organisational, semantic and technical dimensions.</p>
+<ul class="simple">
+<li><p><em>Benefit:</em> all systems contribute to a cohesive ecosystem.</p></li>
+<li><p><em>Implication:</em> deviation is limited, requiring careful alignment in
+design choices.</p></li>
+</ul>
+</dd>
+<dt><strong>Use of the ArchiMate modelling notation</strong></dt><dd><p>ArchiMate standardises how systems are described and analysed.</p>
+<ul class="simple">
+<li><p><em>Benefit:</em> enhanced clarity, comparability and governance.</p></li>
+<li><p><em>Implication:</em> requires specialised expertise and may limit flexibility
+in expressing concepts outside the notation’s scope.</p></li>
+</ul>
+</dd>
+<dt><strong>Extension of the European Interoperability Reference Architecture</strong></dt><dd><p>All designs are inherently dependent on, and must remain compatible
+with, the EIRA specifications.</p>
+<ul class="simple">
+<li><p><em>Benefit:</em> reduced inconsistency.</p></li>
+<li><p><em>Implication:</em> reliance on upstream updates and governance decisions.</p></li>
+</ul>
+</dd>
+<dt><strong>Alignment with EU policy and public administration</strong></dt><dd><p>All designs must directly support European Union policy objectives and
+administrative processes.</p>
+<ul class="simple">
+<li><p><em>Benefit:</em> relevance and public value.</p></li>
+<li><p><em>Implication:</em> may restrict purely technical optimisation where it
+conflicts with policy considerations.</p></li>
+</ul>
+</dd>
+<dt><strong>Continuous evolution under European Union programmes</strong></dt><dd><p>Architectures must adapt in line with programme priorities and
+timelines.</p>
+<ul class="simple">
+<li><p><em>Implication:</em> potential impact on stability and long-term planning.</p></li>
+</ul>
+</dd>
+<dt><strong>Simultaneous coverage of the LOST views</strong></dt><dd><p>Designs must account not only for technical implementation but also for
+legal compliance, organisational structures and semantic consistency.</p>
+<ul class="simple">
+<li><p><em>Benefit:</em> stronger interoperability and reduced systemic risk.</p></li>
+<li><p><em>Implication:</em> greater complexity and coordination, which can extend
+development timelines.</p></li>
+</ul>
+</dd>
+</dl>
 </section>
 <section id="reference-architectures-and-enablers">
-<h2><span class="section-number">1.4. </span>Reference Architectures and Enablers<a class="headerlink" href="#reference-architectures-and-enablers" title="Link to this heading"></a></h2>
+<h2><span class="section-number">4.4. </span>Reference Architectures and Enablers<a class="headerlink" href="#reference-architectures-and-enablers" title="Link to this heading"></a></h2>
 <p>Interoperability patterns play a central role in this approach. Patterns
 capture recurring solutions to common challenges without prescribing
 specific technologies. Instead, they define stable combinations of
-responsibilities, interactions, and constraints that can be implemented
-in different ways. For example, the Federated Identity and Access
-Management enabler addresses authentication and authorisation across
-organisational boundaries. It relies on identity, trust, and access
-control capabilities. Similarly, the Cross-Domain Data Exchange enables
-controlled data sharing between heterogeneous systems, supported by
-interoperability interfaces, messaging, and governance mechanisms. Data
-space enablers extend this further by supporting multi-stakeholder data
-sharing through common governance, semantic and technical alignment.</p>
-<p>These enablers can be identified as part of the Technical View –
-Application in the EIRA / eGovERA reference architecture.</p>
+responsibilities, interactions and constraints that can be implemented in
+different ways.</p>
+<p>The main enablers are:</p>
+<dl class="simple">
+<dt><strong>Federated Identity and Access Management</strong></dt><dd><p>Addresses authentication and authorisation across organisational
+boundaries. It relies on identity, trust and access control
+capabilities.</p>
+</dd>
+<dt><strong>Cross-Domain Data Exchange</strong></dt><dd><p>Enables controlled data sharing between heterogeneous systems, supported
+by interoperability interfaces, messaging and governance mechanisms.</p>
+</dd>
+<dt><strong>Data Space Enablers</strong></dt><dd><p>Extend this further by supporting multi-stakeholder data sharing through
+common governance, and semantic and technical alignment.</p>
+</dd>
+</dl>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>These enablers can be identified as part of the <strong>Technical View –
+Application</strong> in the EIRA / eGovERA reference architecture.</p>
+</div>
 </section>
 <section id="building-blocks">
-<h2><span class="section-number">1.5. </span>Building Blocks<a class="headerlink" href="#building-blocks" title="Link to this heading"></a></h2>
-<p>In this section is provided an overview of the Architecture and Solution
-building blocks present in EIRA and eGovERA. A comprehensive list can be
-found on the “Reference Architecture documentation and publication”
-published separately.</p>
+<h2><span class="section-number">4.5. </span>Building Blocks<a class="headerlink" href="#building-blocks" title="Link to this heading"></a></h2>
+<p>This section provides an overview of the Architecture and Solution Building
+Blocks present in EIRA and eGovERA. A comprehensive list can be found in the
+<em>Reference Architecture documentation and publication</em>, published
+separately.</p>
 <section id="architecture-building-blocks-abbs">
-<h3><span class="section-number">1.5.1. </span>Architecture Building Blocks (ABBs)<a class="headerlink" href="#architecture-building-blocks-abbs" title="Link to this heading"></a></h3>
+<h3><span class="section-number">4.5.1. </span>Architecture Building Blocks (ABBs)<a class="headerlink" href="#architecture-building-blocks-abbs" title="Link to this heading"></a></h3>
 <p>Architecture Building Blocks (ABBs) define the essential requirements to
 design consistent and interoperable digital public services, enabling
-organisations to align solutions with strategic and regulatory
-expectations from the outset. By establishing a common understanding of
-what must be achieved, they reduce ambiguity in system design and
-support more predictable outcomes across initiatives. An ABB represents
-an abstract component that captures architecture requirements and guides
-solution development. Rather than prescribing specific implementations,
-it defines reusable capabilities spanning legal, organisational,
-semantic, and technical views. This abstraction allows decision-makers
-to focus on what a system must accomplish without being constrained by
-how it is implemented, thereby supporting flexibility and long-term
-adaptability. These building blocks also function as normative
-requirement statements of intermediate granularity. They are aligned
-with the European Interoperability Framework principles and expressed as
-functional expectations tied to attributes of European public services.
-This ensures that solutions developed using these definitions inherently
-reflect agreed standards and policy objectives, reducing the risk of
-misalignment with regulatory frameworks. Importantly, Architecture
-Building Blocks describe generic characteristics and functionalities
-rather than concrete solutions. They are used to model reference
-architectures and solution templates, providing a structured foundation
-for consistent system analysis. This approach enables reuse and
-comparability across projects, while mitigating the risk of
-fragmentation or duplication of effort in large-scale public sector
-environments.</p>
+organisations to align solutions with strategic and regulatory expectations
+from the outset. By establishing a common understanding of what must be
+achieved, they reduce ambiguity in system design and support more
+predictable outcomes across initiatives.</p>
+<p>Key characteristics of ABBs:</p>
+<ul class="simple">
+<li><p><strong>Abstract components.</strong> An ABB captures architecture requirements and
+guides solution development. Rather than prescribing specific
+implementations, it defines reusable capabilities spanning the legal,
+organisational, semantic and technical views. This lets decision-makers
+focus on <em>what</em> a system must accomplish without being constrained by
+<em>how</em> it is implemented, supporting flexibility and long-term
+adaptability.</p></li>
+<li><p><strong>Normative requirement statements.</strong> ABBs are requirement statements of
+intermediate granularity, aligned with the European Interoperability
+Framework principles and expressed as functional expectations tied to
+attributes of European public services. Solutions developed using these
+definitions therefore reflect agreed standards, policy objectives and
+regulatory frameworks.</p></li>
+<li><p><strong>Generic, not concrete.</strong> ABBs describe generic characteristics and
+functionalities rather than concrete solutions. They are used to model
+reference architectures and solution templates, providing a structured
+foundation for consistent system analysis. This enables reuse and
+comparability across projects and avoids fragmentation and duplicated
+effort in large-scale public sector environments.</p></li>
+</ul>
 <section id="abbs-in-eira-and-egovera">
-<h4><span class="section-number">1.5.1.1. </span>ABBs in EIRA and eGovERA<a class="headerlink" href="#abbs-in-eira-and-egovera" title="Link to this heading"></a></h4>
-<p>Within EIRA and eGovERA, Architecture Building Blocks (ABBs) serve as
-the core elements of the architecture model used to represent
-requirements. These ABBs are identified across all LOST views (Legal,
-Organisational, Semantic, Technical) and are modelled using the
-appropriate ArchiMate elements, depending on the nature of the
-requirement and the corresponding interoperability view.</p>
-<p>ABBs represent and model the requirements captured during the analysis
-phase, typically originating from a request for architecture development
+<h4><span class="section-number">4.5.1.1. </span>ABBs in EIRA and eGovERA<a class="headerlink" href="#abbs-in-eira-and-egovera" title="Link to this heading"></a></h4>
+<p>Within EIRA and eGovERA, ABBs serve as the core elements of the architecture
+model used to represent requirements. They are identified across all LOST
+views (Legal, Organisational, Semantic, Technical) and are modelled using the
+appropriate ArchiMate elements, depending on the nature of the requirement
+and the corresponding interoperability view.</p>
+<p>ABBs represent and model the requirements captured during the <strong>analysis
+phase</strong>, typically originating from a request for architecture development
 (e.g. within an intervention). In this context, eGovERA provides a
-structured and formal mechanism to document requirements, ensuring that
-they are consistently modelled, reusable, and machine-readable.</p>
+structured and formal mechanism to document requirements, ensuring that they
+are consistently modelled, reusable and machine-readable.</p>
 <p>Beyond their identification, ABBs must be properly integrated within the
 architecture model through the definition of relationships with other
-elements. In particular:</p>
+elements:</p>
 <ul class="simple">
-<li><p>Relationships between ABBs, such as specialisation, composition,
-usage, or realisation, are used to structure requirements at
-different levels of abstraction and to capture dependencies within
-and across LOST views.</p></li>
-<li><p>Relationships between ABBs and SBBs (established during the design
-phase), such as realisation or usage, ensure that each requirement is
+<li><p><strong>Relationships between ABBs</strong> – such as specialisation, composition,
+serving or realisation – structure requirements at different levels of
+abstraction and capture dependencies within and across LOST views.</p></li>
+<li><p><strong>Relationships between ABBs and SBBs</strong> – such as realisation or serving,
+established during the design phase – ensure that each requirement is
 explicitly related to one or more solution elements.</p></li>
 </ul>
 <p>These relationships are expressed using ArchiMate notation and may be
-defined:</p>
-<ul class="simple">
-<li><p>Within the same view and viewpoints</p></li>
-<li><p>Across LOST views</p></li>
-</ul>
-<p>The explicit modelling of these relationships is essential to ensure
-end-to-end traceability, linking requirements across different levels of
-abstraction and enabling a clear connection between ABBs and their
-corresponding SBBs in the solution architecture.</p>
-<p>For further details on ABB specifications and modelling conventions,
-please refer to the EIRA Reference Architecture documentation and
-publication.</p>
+defined either within the same view and viewpoints, or across LOST views.</p>
+<p>Explicitly modelling these relationships is essential to ensure end-to-end
+traceability, linking requirements across different levels of abstraction
+and enabling a clear connection between ABBs and their corresponding SBBs in
+the solution architecture.</p>
+<div class="admonition seealso">
+<p class="admonition-title">See also</p>
+<p>The EIRA Reference Architecture documentation and publication, for
+further details on ABB specifications and modelling conventions.</p>
+</div>
 </section>
 </section>
 <section id="solution-building-blocks-sbbs">
-<h3><span class="section-number">1.5.2. </span>Solution Building Blocks (SBBs)<a class="headerlink" href="#solution-building-blocks-sbbs" title="Link to this heading"></a></h3>
-<p>Solution Building Blocks translate architectural intent into operational
-reality, enabling organisations to deliver tangible digital services
-that meet defined requirements (as ABBs). Their primary value lies in
-bridging the gap between abstract design and concrete implementation,
-ensuring that strategic objectives are effectively realised. A Solution
-Building Block is a concrete implementation or specification that
-realises an Architecture Building Block, specialising the abstract
-capabilities previously defined. This relationship ensures that
-implementation decisions remain aligned with architectural requirements,
-reducing the risk of divergence between design and execution. Solutions
-are composed of one or more Solution Building Blocks assembled to meet
-specific stakeholder needs. This modular composition supports
-flexibility, allowing organisations to adapt or extend solutions without
-redesigning entire systems. It also facilitates reuse, which can lead to
-cost efficiencies and faster delivery timelines. At the implementation
-level, Solution Building Blocks represent tangible components such as
-specifications, applications, services, or infrastructure elements. By
-embodying the functionality described at the architectural level, they
-provide the operational mechanisms required to deliver digital public
-services. However, their effectiveness depends on maintaining alignment
-with the underlying architectural definitions, as deviations can
-introduce interoperability risks or reduce system coherence.</p>
+<h3><span class="section-number">4.5.2. </span>Solution Building Blocks (SBBs)<a class="headerlink" href="#solution-building-blocks-sbbs" title="Link to this heading"></a></h3>
+<p>Solution Building Blocks (SBBs) translate architectural intent into
+operational reality, enabling organisations to deliver tangible digital
+services that meet the requirements defined as ABBs. Their primary value
+lies in bridging the gap between abstract design and concrete
+implementation, ensuring that strategic objectives are effectively realised.</p>
+<p>Key characteristics of SBBs:</p>
+<ul class="simple">
+<li><p><strong>Realisation of ABBs.</strong> An SBB is a concrete implementation or
+specification that realises an ABB, specialising the abstract capabilities
+previously defined. This keeps implementation decisions aligned with
+the architectural requirements.</p></li>
+<li><p><strong>Modular composition.</strong> Solutions are composed of one or more SBBs
+assembled to meet specific stakeholder needs. This supports flexibility,
+allowing organisations to adapt or extend solutions without redesigning
+entire systems, and facilitates reuse, which can lead to cost efficiencies
+and faster delivery.</p></li>
+<li><p><strong>Tangible components.</strong> At the implementation level, SBBs represent
+components such as specifications, applications, services or
+infrastructure elements. By embodying the functionality described at the
+architectural level, they provide the operational mechanisms required to
+deliver digital public services.</p></li>
+</ul>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>The effectiveness of SBBs depends on maintaining alignment with the
+underlying architectural definitions: deviations can introduce
+interoperability risks or reduce system coherence.</p>
+</div>
 <section id="sbbs-in-eira-and-egovera">
-<h4><span class="section-number">1.5.2.1. </span>SBBs in EIRA and eGovERA<a class="headerlink" href="#sbbs-in-eira-and-egovera" title="Link to this heading"></a></h4>
-<p>Within EIRA and eGovERA, Solution Building Blocks (SBBs) represent the
-core elements of the architecture model used to define the solution.
-SBBs correspond to the concrete realisation of requirements and are
-identified across all LOST views (Legal, Organisational, Semantic,
-Technical). They are modelled using the appropriate ArchiMate elements,
-depending on the type of solution component and the corresponding
-interoperability layer.</p>
-<p>SBBs are defined during the design phase, where the requirements
+<h4><span class="section-number">4.5.2.1. </span>SBBs in EIRA and eGovERA<a class="headerlink" href="#sbbs-in-eira-and-egovera" title="Link to this heading"></a></h4>
+<p>Within EIRA and eGovERA, SBBs represent the core elements of the
+architecture model used to define the solution. They correspond to the
+concrete realisation of requirements and are identified across all LOST
+views (Legal, Organisational, Semantic, Technical). They are modelled using
+the appropriate ArchiMate elements, depending on the type of solution
+component and the corresponding interoperability layer.</p>
+<p>SBBs are defined during the <strong>design phase</strong>, where the requirements
 captured as ABBs in the analysis phase are translated into implementable
 solution components. These may include applications, services, data
-specifications, infrastructure components, or agreements. In this
-context, eGovERA provides a structured and formal mechanism to document
-solution architectures, ensuring consistency, reuse, and
-machine-readable representation.</p>
-<p>Similarly to ABBs, SBBs must be properly integrated within the
-architecture model through the definition of relationships with other
-elements. In particular:</p>
+specifications, infrastructure components or agreements. In this context,
+eGovERA provides a structured and formal mechanism to document solution
+architectures, ensuring consistency, reuse and machine-readable
+representation.</p>
+<p>As with ABBs, SBBs must be properly integrated within the architecture model
+through the definition of relationships with other elements:</p>
 <ul class="simple">
-<li><p>Relationships between SBBs, such as composition, aggregation,
-serving, etc., are used to describe how solution components interact
-and are structured within and across LOST views.</p></li>
-<li><p>Relationships between SBBs and ABBs, such as realisation or usage,
-ensure that each solution element is explicitly linked to the
-requirements it realises, maintaining consistency between analysis
-and design.</p></li>
+<li><p><strong>Relationships between SBBs</strong> – such as composition, aggregation or
+serving – describe how solution components interact and are structured
+within and across LOST views.</p></li>
+<li><p><strong>Relationships between SBBs and ABBs</strong> – such as realisation or serving –
+ensure that each solution element is explicitly linked to the requirements
+it realises, maintaining consistency between analysis and design.</p></li>
 </ul>
 <p>These relationships are expressed using ArchiMate notation and may be
-defined:</p>
-<ul class="simple">
-<li><p>Within the same view and viewpoints</p></li>
-<li><p>Across LOST views</p></li>
-</ul>
-<p>The explicit modelling of these relationships is essential to ensure
-end-to-end traceability, linking solution components to their
-corresponding requirements and enabling a coherent and verifiable
-solution architecture.</p>
-<p>For further details on SBB specifications and modelling conventions,
-please refer to the EIRA Reference Architecture documentation and
-publication.</p>
+defined either within the same view and viewpoints, or across LOST views.</p>
+<p>Explicitly modelling these relationships is essential to ensure end-to-end
+traceability, linking solution components to their corresponding
+requirements and enabling a coherent and verifiable solution architecture.</p>
+<div class="admonition seealso">
+<p class="admonition-title">See also</p>
+<p>The EIRA Reference Architecture documentation and publication, for
+further details on SBB specifications and modelling conventions.</p>
+</div>
 </section>
 </section>
 </section>
 <section id="governance-and-review-process">
-<h2><span class="section-number">1.6. </span>Governance and Review Process<a class="headerlink" href="#governance-and-review-process" title="Link to this heading"></a></h2>
+<h2><span class="section-number">4.6. </span>Governance and Review Process<a class="headerlink" href="#governance-and-review-process" title="Link to this heading"></a></h2>
 <section id="conformance-and-compliance">
-<h3><span class="section-number">1.6.1. </span>Conformance and Compliance<a class="headerlink" href="#conformance-and-compliance" title="Link to this heading"></a></h3>
-<p>Governance within EIRA and eGovERA is structured around validation,
-conformance, and compliance. Validation assesses whether the
-architecture meets functional, non-functional, and interoperability
-requirements. It focuses on fitness for purpose and alignment with
-policy objectives. Conformance evaluates whether the architecture
-correctly applies EIRA and eGovERA principles, building blocks, and
-modelling rules. It ensures that interoperability is embedded by design
-and that traceability between requirements and solutions is maintained.
-This process may involve automated checks and expert review. Compliance
-addresses adherence to legal and regulatory requirements. It ensures
-that solutions can be deployed within the European legal framework,
-including data protection, sector-specific legislation, and broader
-policy obligations. Failure to meet compliance requirements presents
-significant legal and operational risks.</p>
+<h3><span class="section-number">4.6.1. </span>Conformance and Compliance<a class="headerlink" href="#conformance-and-compliance" title="Link to this heading"></a></h3>
+<p>Governance within EIRA and eGovERA is structured around three
+complementary assessments:</p>
+<dl class="simple">
+<dt><strong>Validation</strong></dt><dd><p>Assesses whether the architecture meets functional, non-functional and
+interoperability requirements. It focuses on fitness for purpose and
+alignment with policy objectives.</p>
+</dd>
+<dt><strong>Conformance</strong></dt><dd><p>Evaluates whether the architecture correctly applies EIRA and eGovERA
+principles, building blocks and modelling rules. It ensures that
+interoperability is embedded by design and that traceability between
+requirements and solutions is maintained. This process may involve
+automated checks and expert review.</p>
+</dd>
+<dt><strong>Compliance</strong></dt><dd><p>Addresses adherence to legal and regulatory requirements. It ensures that
+solutions can be deployed within the European legal framework, including
+data protection, sector-specific legislation and broader policy
+obligations. Failure to meet compliance requirements presents significant
+legal and operational risks.</p>
+</dd>
+</dl>
 </section>
 <section id="conformance-levels">
-<h3><span class="section-number">1.6.2. </span>Conformance Levels<a class="headerlink" href="#conformance-levels" title="Link to this heading"></a></h3>
-<p>Conformance is structured across three levels: mandatory, recommended,
-and optional. Mandatory elements establish baseline requirements,
-including the use of LOST views, ArchiMate modelling, and ELAP
-principles. These are essential for any solution claiming alignment.
-Recommended elements enhance quality and interoperability, such as the
-use of reusable EU assets and advanced modelling practices. While not
-required, their adoption improves sustainability. Optional elements
-provide flexibility for domain-specific or performance-related
-enhancements without compromising core principles. This tiered approach
-allows proportional application across different contexts.</p>
+<h3><span class="section-number">4.6.2. </span>Conformance Levels<a class="headerlink" href="#conformance-levels" title="Link to this heading"></a></h3>
+<p>Conformance is structured across three levels. This tiered approach allows
+proportional application across different contexts.</p>
+<table class="docutils align-default">
+<colgroup>
+<col style="width: 18.0%" />
+<col style="width: 42.0%" />
+<col style="width: 40.0%" />
+</colgroup>
+<thead>
+<tr class="row-odd"><th class="head"><p>Level</p></th>
+<th class="head"><p>Purpose</p></th>
+<th class="head"><p>Examples</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><strong>Mandatory</strong></p></td>
+<td><p>Establishes the baseline requirements, essential for any solution
+claiming alignment.</p></td>
+<td><p>Use of the LOST views, ArchiMate modelling and ELAP principles.</p></td>
+</tr>
+<tr class="row-odd"><td><p><strong>Recommended</strong></p></td>
+<td><p>Enhances quality and interoperability. Not required, but its adoption
+improves sustainability.</p></td>
+<td><p>Use of reusable EU assets and advanced modelling practices.</p></td>
+</tr>
+<tr class="row-even"><td><p><strong>Optional</strong></p></td>
+<td><p>Provides flexibility without compromising core principles.</p></td>
+<td><p>Domain-specific or performance-related enhancements.</p></td>
+</tr>
+</tbody>
+</table>
 </section>
 <section id="maintenance-and-evolution">
-<h3><span class="section-number">1.6.3. </span>Maintenance and Evolution<a class="headerlink" href="#maintenance-and-evolution" title="Link to this heading"></a></h3>
-<p>The reference architecture follows a structured lifecycle to remain
-relevant and responsive to user needs. Changes are categorised as major,
-minor, or patch releases, depending on their impact. Major changes
-introduce structural modifications and require careful transition
-planning, while minor and patch updates maintain continuity. In order to
-support sustainability, the evolution and maintenance process is
-organised in 2-year cycles. It means that major releases just happen
-every two years and aligning with community needs. This approach ensures
-that the architecture can evolve without disrupting its core structure.
-Ongoing community input plays a key role in maintaining relevance and
-practicality.</p>
+<h3><span class="section-number">4.6.3. </span>Maintenance and Evolution<a class="headerlink" href="#maintenance-and-evolution" title="Link to this heading"></a></h3>
+<p>The reference architecture follows a structured lifecycle to remain relevant
+and responsive to user needs. Changes are categorised by their impact:</p>
+<ul class="simple">
+<li><p><strong>Major releases</strong> introduce structural modifications and require careful
+transition planning.</p></li>
+<li><p><strong>Minor and patch releases</strong> maintain continuity with the current
+structure.</p></li>
+</ul>
+<p>To support sustainability, the evolution and maintenance process is
+organised in <strong>two-year cycles</strong>: major releases happen only every two
+years, in line with community needs. This ensures that the architecture can
+evolve without disrupting its core structure.</p>
+<p>Ongoing community input plays a key role in keeping the architecture relevant
+and practical.</p>
 </section>
 </section>
 </section>
@@ -474,16 +636,18 @@ practicality.</p>
            </div>
           </div>
           <footer><div class="rst-footer-buttons" role="navigation" aria-label="Footer">
-        <a href="aim.html" class="btn btn-neutral float-left" title="3. eGovERA Architecture Implementation Method" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
-        <a href="usage-guidance.html" class="btn btn-neutral float-right" title="2. Usage Guidance and Methodology for an Intervention" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
+        <a href="aim.html" class="btn btn-neutral float-left" title="3. Architecture Implementation Method" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
+        <a href="usage-guidance.html" class="btn btn-neutral float-right" title="5. Usage Guidance and Methodology for an Intervention" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
     </div>
 
   <hr/>
 
   <div role="contentinfo">
-    <p>&#169; Copyright © Copyright 2026, European Commission, DIGIT.</p>
+    <p>&#169; Copyright 2026, European Commission, DIGIT.</p>
   </div>
 
+  
+  <p class="saf-report"><a href="https://code.europa.eu/eira/iop-arch-solutions-documentation/solution-architecture-framework-saf/-/work_items?sort=created_date&state=opened&first_page_size=20">Report an issue or suggest a change</a></p>
    
 
 </footer>
@@ -495,7 +659,9 @@ practicality.</p>
       jQuery(function () {
           SphinxRtdTheme.Navigation.enable(true);
       });
-  </script> 
+  </script>
+   
+  <a class="eira-top" href="#" aria-label="Back to top" title="Back to top">&#8593;</a>
 
 </body>
 </html>
